@@ -1,0 +1,49 @@
+{
+  "name": "fundraising",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "run-p server start",
+    "server": "nodemon server.js",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "proxy": "http://localhost:5000",
+  "dependencies": {
+    "mysql2": "^3.10.0",
+    "chart": "^0.1.2",
+    "chart.js": "^4.4.6",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "for": "^0.0.1-dev.0",
+    "mssql": "^11.0.1",
+    "nodemon": "^3.1.4",
+    "npm-run-all": "^4.1.5",
+    "package": "^1.0.1",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-day-picker": "^9.0.8",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.1",
+    "react-shadow": "^20.5.0",
+    "the": "^1.0.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.9.0",
+    "eslint-plugin-react": "^7.35.0",
+    "eslint-plugin-react-hooks": "^5.1.0-rc.0",
+    "eslint-plugin-react-refresh": "^0.4.9",
+    "globals": "^15.9.0",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "vite": "^5.4.11"
+  }
+}
